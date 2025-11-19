@@ -1,0 +1,23 @@
+1. Yes: on line 3, i should be instantiated on a value of 0 so you start at the beginning of the attendance_records vector.
+
+2. If a vector of length 0 was inputted (which the program is not intended for, but it can still be done) then you would never attempt to access any positions in a vector, meaning that the incorrect indexing does not matter.
+
+3. 
+input: {1, 0, 0, 0, 1, 1, 1, 1, 1, 1}
+expected: True
+Actual: True
+explanation: I am executing the fault, but does not result in an error state because the program is not keeping track of the number of zeroes and the program would skip position 0 which does not contain a zero so it does not contribute to the correct answer.
+
+4. 
+input: {0, 0, 0, 0, 1, 1, 1, 1, 1, 1}
+expected: True
+Actual: True
+explanation: The program would records the incorrect number of absences (should record 4 absences, but it records 3 due to incorrect indexing). It does not fail because it still outputs the student fails since it does still meet the requisite number of absences recorded.
+
+5.
+input: {0, 1, 1, 1, 1, 1, 1, 0, 0, 1}
+expected: True
+Actual: False
+explanation: There are 3 total zeroes, but since the program starts at position 1 the zero at position 0 is not recorded.
+
+NOTE: The c++ code that I have included FIXES the error defined above, 
